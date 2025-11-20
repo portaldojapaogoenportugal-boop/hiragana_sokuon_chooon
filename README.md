@@ -1,0 +1,2 @@
+# hiragana_sokuon_chooon
+hiragana_sokuon_chooon
